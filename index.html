@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leuwi Hejo Retreat | Authentic Eco-Adventure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Outfit', sans-serif; background-image: radial-gradient(circle at 50% 50%, #122012 0%, #0a100a 100%); }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+        .glass { background: rgba(20, 40, 20, 0.4); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .text-gradient { background: linear-gradient(to right, #6EE7B7, #10B981); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .eco-overlay { background: linear-gradient(to top, #0f170f 0%, #0f170f44 50%, transparent 100%); }
+        .card-shadow { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); }
+        .mobile-menu { transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .mobile-menu.active { transform: translateX(0); }
+    </style>
+</head>
+<body class="bg-[#0f170f] text-stone-200 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-[100] px-6 md:px-24 py-6 flex justify-between items-center glass">
+        <div class="text-2xl font-serif font-bold tracking-[0.3em] text-gradient">LEUWI HEJO</div>
+        
+        <!-- Desktop Menu -->
+        <div class="hidden lg:flex space-x-12 text-[10px] uppercase tracking-[0.3em] font-light">
+            <a href="#about" class="hover:text-emerald-400 transition-colors">Philosophy</a>
+            <a href="#rooms" class="hover:text-emerald-400 transition-colors">Sanctuaries</a>
+            <a href="#amenities" class="hover:text-emerald-400 transition-colors">Immersion</a>
+            <a href="#contact" class="hover:text-emerald-400 transition-colors">Connect</a>
+        </div>
+
+        <div class="flex items-center gap-6">
+            <a href="https://wa.me/6281234567890?text=Sampurasun%20Leuwi%20Hejo%20Retreat,%20I'd%20like%20to%20book%20a%20stay!" 
+               target="_blank" 
+               class="hidden md:block px-8 py-3 border border-emerald-600/50 hover:bg-emerald-600/20 transition-all text-[10px] uppercase tracking-[0.2em]">
+                Book Now
+            </a>
+            
+            <!-- Mobile Toggle -->
+            <button id="menu-toggle" class="lg:hidden p-2 text-emerald-400 focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 8h16M4 16h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay" class="fixed inset-0 z-[90] bg-[#0a100a] translate-x-full mobile-menu lg:hidden">
+        <div class="flex flex-col h-full justify-center items-center space-y-12 text-2xl font-serif">
+            <a href="#about" class="menu-link hover:text-emerald-400">Philosophy</a>
+            <a href="#rooms" class="menu-link hover:text-emerald-400">Sanctuaries</a>
+            <a href="#amenities" class="menu-link hover:text-emerald-400">Immersion</a>
+            <a href="#contact" class="menu-link hover:text-emerald-400">Connect</a>
+            <a href="https://wa.me/6281234567890?text=Sampurasun%20Leuwi%20Hejo%20Retreat..." class="px-10 py-5 bg-emerald-600 text-stone-900 text-xs font-bold uppercase tracking-widest rounded-full">Book Stay</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="images/hero.png" alt="Rancabali Waterfall" class="absolute inset-0 w-full h-full object-cover scale-105 animate-[pulse_15s_infinite]">
+        <div class="absolute inset-0 eco-overlay"></div>
+        <div class="relative z-10 text-center px-4 max-w-5xl">
+            <span class="text-emerald-400 uppercase tracking-[0.6em] text-[10px] mb-6 block opacity-80">Rancabali, Bandung | World-Class 5-Star Eco Resort</span>
+            <h1 class="text-6xl md:text-9xl font-bold mb-8 leading-none tracking-tight">Nyungsep di <br><span class="italic font-light text-stone-400 text-5xl md:text-8xl">Leuwi Hejo...</span></h1>
+            <p class="text-stone-300 text-lg md:text-2xl font-light max-w-3xl mx-auto mb-12 leading-relaxed opacity-90">
+                "Hudang di Haté Nu Lestari." Terjun ke kolam hijau Rancabali, bangun dengan hati yang lestari di pelukan alam Ciwidey.
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                <a href="https://wa.me/6281234567890?text=Sampurasun%20Leuwi%20Hejo%20Retreat,%20I'd%20like%20to%20know%20more%20about%20your%20rooms." target="_blank" class="px-12 py-5 bg-emerald-600 hover:bg-emerald-500 text-stone-900 font-bold transition-all rounded-full shadow-2xl shadow-emerald-900/40 uppercase text-xs tracking-widest">Book Your Escape</a>
+                <a href="https://wa.me/6281234567890?text=Sampurasun%20Leuwi%20Hejo%20Retreat,%20tell%20me%20about%20your%20sustainability%20impact." target="_blank" class="group text-stone-200 flex items-center gap-3 text-sm tracking-widest uppercase">
+                    Our Impact <span class="w-12 h-px bg-stone-500 group-hover:w-16 transition-all bg-emerald-500"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="about" class="py-32 px-6 md:px-24 grid md:grid-cols-2 gap-20 items-center">
+        <div class="relative group">
+            <div class="absolute -inset-6 border border-emerald-900/50 group-hover:inset-0 transition-all duration-1000"></div>
+            <img src="images/about.png" alt="Forest Bathing Ciwidey" class="w-full h-[600px] object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-1000">
+        </div>
+        <div>
+            <h2 class="text-5xl md:text-7xl font-bold mb-10 leading-tight">The Soul of the <br>Highlands</h2>
+            <p class="text-stone-400 leading-loose mb-10 text-lg font-light">
+                Nestled in the heart of Rancabali, Leuwi Hejo Retreat is more than a hotel—it’s an immersion into the natural rhythms of West Java. Our architecture breathes with the misty forests, using sustainable bamboo and local stones to create a sanctuary for the modern soul.
+            </p>
+            <ul class="space-y-6 mb-12">
+                <li class="flex items-center gap-4 text-stone-300">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    <span>Trekking Ancient Forest Trails</span>
+                </li>
+                <li class="flex items-center gap-4 text-stone-300">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    <span>Forest Bathing & Tea Meditation</span>
+                </li>
+                <li class="flex items-center gap-4 text-stone-300">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    <span>Situ Patenggang Eco-Tours</span>
+                </li>
+            </ul>
+            <div class="flex gap-12 pt-10 border-t border-emerald-900/30">
+                <div>
+                    <span class="text-4xl font-serif text-emerald-500">98%</span>
+                    <p class="text-[10px] uppercase tracking-[0.2em] text-stone-500 mt-2">Energy Neutral</p>
+                </div>
+                <div>
+                    <span class="text-4xl font-serif text-emerald-500">0%</span>
+                    <p class="text-[10px] uppercase tracking-[0.2em] text-stone-500 mt-2">Plastic Usage</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="py-32 bg-[#0a100a]">
+        <div class="px-6 md:px-24 mb-20">
+            <span class="text-emerald-500 uppercase tracking-[0.4em] text-[10px]">Accommodations</span>
+            <h2 class="text-5xl md:text-7xl font-bold mt-6 tracking-tight">5-Star Homy Sanctuaries</h2>
+            <div class="mt-4 flex gap-4 text-[10px] uppercase tracking-widest text-stone-500">
+                <span>Minimum 26m² Luxury</span>
+                <span class="w-1 h-1 rounded-full bg-emerald-500 my-auto"></span>
+                <span>24-Hour Room Service</span>
+            </div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-x-12 gap-y-24 px-6 md:px-24">
+            <!-- Room 1: Standard -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-8 relative aspect-[4/5]">
+                    <img src="images/standard.png" alt="Standard Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s]">
+                    <div class="absolute top-4 right-4 glass px-3 py-1 text-[10px] tracking-widest uppercase">26 m² Essential</div>
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-3xl mb-4">Standard Room</h3>
+                        <p class="text-stone-400 text-sm tracking-widest uppercase leading-loose border-l border-emerald-900/30 pl-6">Kamar dengan fasilitas dasar yang nyaman, elegan, dan fungsional.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Room 2: Deluxe -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-8 relative aspect-[4/5]">
+                    <img src="images/deluxe.png" alt="Deluxe Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s]">
+                    <div class="absolute top-4 right-4 glass px-3 py-1 text-[10px] tracking-widest uppercase">Premium View</div>
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-3xl mb-4">Deluxe Room</h3>
+                        <p class="text-stone-400 text-sm tracking-widest uppercase leading-loose border-l border-emerald-900/30 pl-6">Kamar yang lebih luas dengan pemandangan pegunungan yang lebih mendalam.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Room 3: Junior Suite -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-8 relative aspect-[4/5]">
+                    <img src="images/junior_suite.png" alt="Junior Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s]">
+                    <div class="absolute top-4 right-4 glass px-3 py-1 text-[10px] tracking-widest uppercase">Integrated Living</div>
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-3xl mb-4">Junior Suite</h3>
+                        <p class="text-stone-400 text-sm tracking-widest uppercase leading-loose border-l border-emerald-900/30 pl-6">Kamar luas dengan ruang duduk yang menyatu, ideal untuk relaksasi total.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Room 4: Executive Suite -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-8 relative aspect-[4/5]">
+                    <img src="images/executive_suite.png" alt="Executive Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s]">
+                    <div class="absolute top-4 right-4 glass px-3 py-1 text-[10px] tracking-widest uppercase">52 m² Signature</div>
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-3xl mb-4">Executive Suite</h3>
+                        <p class="text-stone-400 text-sm tracking-widest uppercase leading-loose border-l border-emerald-900/30 pl-6">Kamar memiliki ruang tamu terpisah dari ruang tidur dengan akses ke lounge.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Room 5: Presidential Suite -->
+            <div class="group cursor-pointer md:col-span-2">
+                <div class="overflow-hidden mb-8 relative aspect-[16/9]">
+                    <img src="images/presidential_suite.png" alt="Presidential Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s]">
+                    <div class="absolute top-8 left-8 glass px-6 py-3 text-[10px] tracking-widest uppercase">The Pinnacle of Rancabali</div>
+                </div>
+                <div class="flex justify-between items-center bg-emerald-950/20 p-12 border border-emerald-900/20">
+                    <div class="max-w-2xl">
+                        <h3 class="text-5xl font-bold mb-6">Presidential Suite</h3>
+                        <p class="text-stone-400 text-sm tracking-[0.2em] uppercase leading-loose">Layanan concierge pribadi dengan desain termegah dan pemandangan Situ Patenggang 270 derajat.</p>
+                    </div>
+                    <a href="https://wa.me/6281234567890?text=I'm%20interested%20in%20the%20Presidential%20Suite." target="_blank" class="p-8 border border-emerald-500/30 rounded-full hover:bg-emerald-600 hover:text-stone-900 transition-all group-hover:scale-110">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section id="amenities" class="py-32 px-6 md:px-24 bg-[#0f170f]">
+        <div class="max-w-3xl mb-24">
+            <h2 class="text-5xl md:text-7xl font-bold mb-8">Natural Rhythms</h2>
+            <p class="text-stone-400 text-lg font-light leading-relaxed">Reconnect with the earth through our curated eco-experiences. From forest bathing to organic farming, we offer immersion into the wild.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="group border border-emerald-900/30 p-10 hover:bg-emerald-950/20 transition-all duration-500 hover:-translate-y-2">
+                <div class="w-12 h-12 mb-8 text-emerald-500">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
+                </div>
+                <h4 class="uppercase tracking-[0.3em] text-emerald-500 text-xs font-bold mb-4">Concierge 24/7</h4>
+                <p class="text-stone-500 text-sm leading-relaxed font-light">Layanan concierge pribadi siap melayani setiap kebutuhan Anda, kapan saja.</p>
+            </div>
+            <div class="group border border-emerald-900/30 p-10 hover:bg-emerald-950/20 transition-all duration-500 hover:-translate-y-2">
+                <div class="w-12 h-12 mb-8 text-emerald-500">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                </div>
+                <h4 class="uppercase tracking-[0.3em] text-emerald-500 text-xs font-bold mb-4">In-Room Dining</h4>
+                <p class="text-stone-500 text-sm leading-relaxed font-light">Menu gourmet yang dikurasi khusus untuk pengalaman makan malam privat di suite Anda.</p>
+            </div>
+            <div class="group border border-emerald-900/30 p-10 hover:bg-emerald-950/20 transition-all duration-500 hover:-translate-y-2">
+                <div class="w-12 h-12 mb-8 text-emerald-500">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 20l-5.447-2.724A2 2 0 013 15.492V4.508a2 2 0 011.553-1.938l6-1.5a2 2 0 01.894 0l6 1.5A2 2 0 0119 4.508v10.984a2 2 0 01-1.553 1.938L12 20M9 20V8L3 6.5M9 20l3 2 3-2M12 22V10l7-1.75"></path></svg>
+                </div>
+                <h4 class="uppercase tracking-[0.3em] text-emerald-500 text-xs font-bold mb-4">Highland Trekking</h4>
+                <p class="text-stone-500 text-sm leading-relaxed font-light">Petualangan terpadu menyusuri hutan pinus murni dan perkebunan teh Situ Patenggang.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-24 border-t border-emerald-950 px-6 md:px-24">
+        <div class="grid md:grid-cols-4 gap-16 mb-24">
+            <div class="col-span-2">
+                <div class="text-3xl font-serif font-bold tracking-widest text-gradient mb-8 uppercase">LEUWI HEJO</div>
+                <p class="text-stone-500 max-w-sm font-light leading-loose italic">"Nyungsep di Leuwi Hejo, Hudang di Haté Nu Lestari."</p>
+                <div class="mt-10 flex gap-6">
+                    <span class="w-10 h-10 rounded-full border border-emerald-900/50 flex items-center justify-center text-xs hover:bg-emerald-600 transition-all cursor-pointer">IG</span>
+                    <span class="w-10 h-10 rounded-full border border-emerald-900/50 flex items-center justify-center text-xs hover:bg-emerald-600 transition-all cursor-pointer">TW</span>
+                    <span class="w-10 h-10 rounded-full border border-emerald-900/50 flex items-center justify-center text-xs hover:bg-emerald-600 transition-all cursor-pointer">LI</span>
+                </div>
+            </div>
+            <div>
+                <h5 class="uppercase tracking-[0.3em] text-[10px] font-bold mb-8 text-stone-500">Navigation</h5>
+                <ul class="text-stone-400 space-y-5 text-sm font-light">
+                    <li><a href="#" class="hover:text-emerald-400 transition-colors">Our Ethos</a></li>
+                    <li><a href="#" class="hover:text-emerald-400 transition-colors">Stays</a></li>
+                    <li><a href="#" class="hover:text-emerald-400 transition-colors">Journal</a></li>
+                    <li><a href="#" class="hover:text-emerald-400 transition-colors">Impact Report</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="uppercase tracking-[0.3em] text-[10px] font-bold mb-8 text-stone-500">Location</h5>
+                <ul class="text-stone-400 space-y-5 text-sm font-light">
+                    <li>Rancabali, Ciwidey, West Java</li>
+                    <li>Coordinates: 7.16° S, 107.41° E</li>
+                    <li>Connect: sampurasun@leuwihejo.retreat</li>
+                </ul>
+            </div>
+        </div>
+        <div class="pt-12 border-t border-emerald-950 flex flex-col md:flex-row justify-between items-center text-[10px] text-stone-600 uppercase tracking-[0.4em]">
+            <p>&copy; 2026 Leuwi Hejo Retreat. Built for Nature.</p>
+            <div class="flex space-x-12 mt-6 md:mt-0">
+                <a href="#" class="hover:text-emerald-500 transition-colors">Privacy</a>
+                <a href="#" class="hover:text-emerald-500 transition-colors">Ethics</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281234567890?text=Sampurasun%20Leuwi%20Hejo%20Retreat,%20I'd%20like%20to%20chat%20with%20you." 
+       target="_blank"
+       class="fixed bottom-8 right-8 z-[100] bg-[#25D366] p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center group">
+        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        <span class="absolute right-full mr-4 bg-emerald-900 text-stone-200 px-4 py-2 rounded-lg text-xs tracking-widest uppercase whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity border border-emerald-500/30">
+            Chat with us
+        </span>
+    </a>
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu-overlay');
+        const menuLinks = document.querySelectorAll('.menu-link');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('translate-x-full');
+            const icon = document.getElementById('menu-icon');
+            if (mobileMenu.classList.contains('translate-x-full')) {
+                icon.setAttribute('d', 'M4 8h16M4 16h16');
+            } else {
+                icon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+            }
+        });
+
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+            });
+        });
+    </script>
+</body>
+</html>
